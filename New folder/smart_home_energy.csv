@@ -1,0 +1,11 @@
+Device_Name,Watt,Usage_Hours
+
+Fan,75,8
+
+TV,120,5
+
+AC,1500,6
+
+Light,,10
+
+Laptop,65,7

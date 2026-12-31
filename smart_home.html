@@ -1,0 +1,87 @@
+<!DOCTYPE HTML>
+<HTML>
+  <HEAD>
+    <title>Smart Home Dashboard</title>
+    <link rel="stylesheet" href="smart_home.css">
+  </HEAD>
+  <BODY>
+
+    <nav class="navbar">
+        <span class="logo">SmartEco Logo</span>
+        <a href="#home">Home</a>
+        <a href="#zones">Zones</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header id="home">
+        <h1>Smart Home Dashboard</h1>
+        <p>Welcome to your centralized smart home interface. Monitor and control your room metrics and home systems in real time.</p>
+    </header>
+
+   <div class="Dashboard" id="zones"> 
+     
+   <div class="Card1">
+       <h2>Living Room</h2>
+       <img src="images/Living.jpg" alt="Living Room" class="zone-img">
+       <p class="Tempreature">22°C</p>
+      </div>
+
+     <div class="Card2">
+       <h2>Kitchen</h2>
+       <img src="images/Kitchen.jpg" alt="Kitchen" class="zone-img">
+       <p class="Tempereature">24°C</p>
+       </div>
+
+      <div class="Card3">
+       <h2>Security Zones</h2>
+       <img src="images/Security.jpg" alt="Security Camera" class="zone-img">
+       <p class="Tempreature">Active</p>
+       </div>
+    </div>
+      
+    <h2>Device Metrics</h2>
+    <table class="device-table">
+        <tr>
+            <th>Room</th>
+            <th>Status</th>
+            <th>Temperature</th>
+        </tr>
+        <tr>
+            <td>Living Room</td>
+            <td>ON</td>
+            <td>22°C</td>
+        </tr>
+        <tr>
+            <td>Kitchen</td>
+            <td>ON</td>
+            <td>24°C</td>
+        </tr>
+        <tr>
+            <td>Security Zones</td>
+            <td>Active</td>
+            <td>Safe</td>
+        </tr>
+    </table>
+
+   
+    <div class="contact-section" id="contact">
+        <h2>Contact Support</h2>
+        <form>
+            <label for="name">Name:</label><br>
+            <!-- Inputs With Padding & Borders for Box Model -->
+            <input type="text" id="name" name="name" class="form-input" placeholder="Enter your name"><br><br>
+            
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" class="form-input" placeholder="How can we help?"></textarea><br><br>
+            
+            <input type="submit" value="Submit" class="submit-btn">
+        </form>
+    </div>
+
+    <!-- 5. Footer -->
+    <footer>
+        <p>&copy; 2026 Smart Home Eco-System. All rights reserved.</p>
+    </footer>
+
+  </BODY>
+</HTML>

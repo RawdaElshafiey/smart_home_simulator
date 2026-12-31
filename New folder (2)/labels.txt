@@ -1,0 +1,2 @@
+0 Authorized_Residents
+1 Unknown_Visitors
